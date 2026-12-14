@@ -1,0 +1,10 @@
+{
+  "client_id": "https://sachinkale-1987.github.io/dobby/agent.json",
+  "client_name": "Dobby",
+  "logo_uri": "https://sachinkale-1987.github.io/dobby/dobby.png",
+  "jwks_uri": "https://sachinkale-1987.github.io/dobby/jwks.json",
+  "redirect_uris": [
+    "http://127.0.0.1:4747/oauth/callback"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt"
+}
